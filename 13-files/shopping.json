@@ -1,0 +1,20 @@
+[
+    {
+        "ad": "çörək",
+        "miqdar": 2,
+        "qiymət": 0.8,
+        "alınıb": true
+    },
+    {
+        "ad": "cay",
+        "miqdar": 1,
+        "qiymət": 3.25,
+        "alınıb": true
+    },
+    {
+        "ad": "sokolad",
+        "miqdar": 5,
+        "qiymət": 2.0,
+        "alınıb": false
+    }
+]
